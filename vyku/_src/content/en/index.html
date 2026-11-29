@@ -1,0 +1,152 @@
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="container">
+    <p class="eyebrow">LOCAL-FIRST · FAMILY ASSETS</p>
+    <h1 class="display" id="hero-title">Your family's assets, kept on your own devices</h1>
+    <p class="lead">Vyku gathers devices, accounts, subscriptions, documents and files in one place, with attachments, expiry reminders and encrypted backups. Everything stays on your machine: no account, no cloud upload.</p>
+    <div class="btn-row">
+      <a class="btn btn-accent" href="features.html">See what it does</a>
+      <a class="btn btn-secondary" href="docs.html">Read the docs</a>
+    </div>
+    <div class="platform-strip">Windows · Android ｜ iOS / macOS paused ｜ Simplified Chinese · Traditional Chinese · English</div>
+  </div>
+</section>
+
+<section class="section" id="values" aria-labelledby="values-title">
+  <div class="container">
+    <h2 class="section-title" id="values-title">Three design choices</h2>
+    <div class="grid l-thirds">
+      <article class="card">
+        <h3 class="card-title">Local-first</h3>
+        <p>The database, attachments and backups stay on your device. Cut the network and assets, reminders and search keep working; nothing downgrades.</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">One home</h3>
+        <p>Physical assets, digital accounts and document assets share one set of fields and attachments, so renewal dates and warranties stop living in scattered notes.</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">Expiry reminders</h3>
+        <p>Subscriptions, domains and warranties enter the reminder list before they expire. Open one to jump back to its asset, then mark it done.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="assets" aria-labelledby="assets-title">
+  <div class="container">
+    <h2 class="section-title" id="assets-title">Three asset types, one set of fields</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>Type</th><th>Examples</th><th>Typical fields</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Physical assets</td><td>Phones, computers, NAS, cameras, appliances</td><td>Purchase date, warranty, storage location</td></tr>
+          <tr><td>Digital assets</td><td>Accounts, subscriptions, domains, VPS / servers</td><td>Renewal date, linked mailbox, expiry reminder</td></tr>
+          <tr><td>Document assets</td><td>Certificates, contracts, invoices, warranties, insurance</td><td>Document number, valid until, attachments</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="boundary" aria-labelledby="boundary-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="boundary-title">Data boundary</h2>
+      <p>Vyku has no account system and no cloud sync. On first launch it creates a SQLite database and an attachment folder inside the directory you choose.</p>
+      <p>Backups are single AES-256-GCM encrypted archives that contain the database, the attachment manifest, sizes and SHA-256 values. A restore verifies first and rolls back on failure.</p>
+      <p>The only network call is an update check: it reads the public GitHub latest release endpoint and never uploads devices, assets or usage data.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>Item</th><th>Actual behaviour</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Storage</td><td>Local data directory, described in the docs</td></tr>
+          <tr><td>Backup format</td><td>Encrypted schema 3 single file, shared by Windows and Android</td></tr>
+          <tr><td>Uploads</td><td>No database, attachment or usage data leaves the device</td></tr>
+          <tr><td>Network calls</td><td>Only the update check reads a public endpoint</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="capabilities" aria-labelledby="capabilities-title">
+  <div class="container">
+    <h2 class="section-title" id="capabilities-title">Six capabilities that already ship</h2>
+    <ul class="grid l-thirds check-list">
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">Asset management</h3><p>Create, edit, delete and categorise; fields follow the asset type.</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">Attachments</h3><p>Take a photo or pick a file; SHA-256 is verified before and after storage.</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">Expiry reminders</h3><p>Warranties, domains and subscriptions; Android recovers notification permission.</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">Local search</h3><p>Queries the local database, so offline results are identical.</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">Encrypted backup</h3><p>AES-256-GCM archives, verified before restore and rolled back on failure.</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">Import and export</h3><p>CSV and JSON for plain data, plus update checks against public releases.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="platforms" aria-labelledby="platforms-title">
+  <div class="container grid l-halves">
+    <div>
+      <h2 class="section-title" id="platforms-title">Three languages</h2>
+      <p>The interface ships in Simplified Chinese, Traditional Chinese and English, and the choice survives a restart.</p>
+      <p>Documentation, changelog and FAQ keep the same structure in all three languages, with matching terms and version numbers.</p>
+    </div>
+    <div>
+      <h2 class="section-title">Two platforms</h2>
+      <p>Vyku is built and accepted on Windows and Android today. iOS and macOS are paused: no project, no installer and no acceptance plan.</p>
+      <p>Both platforms share the encrypted schema 3 backup, so data can move between devices as a backup archive.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="release" aria-labelledby="release-title">
+  <div class="container">
+    <h2 class="section-title" id="release-title"><svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-download"></use></svg> Download</h2>
+    <p><span class="pill pill-neutral">Not released</span></p>
+    <p>V0.18.0 is still in development. The repository only holds internal debug builds, so there is nothing the public can install. The download page explains how installation and verification will work, plus the current limits.</p>
+    <div class="btn-row">
+      <a class="btn btn-secondary" href="download.html">Read the download notes</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq-entry" aria-labelledby="faq-entry-title">
+  <div class="container">
+    <h2 class="section-title" id="faq-entry-title">Start with these three</h2>
+    <div class="grid l-thirds">
+      <a class="card card--link" href="faq.html#platform">
+        <h3 class="card-title">Which platforms?</h3>
+        <p class="body-sm">Windows and Android; iOS / macOS are paused.</p>
+      </a>
+      <a class="card card--link" href="faq.html#data">
+        <h3 class="card-title">Where does data live?</h3>
+        <p class="body-sm">In a local database and attachment folder; nothing is uploaded.</p>
+      </a>
+      <a class="card card--link" href="faq.html#restore">
+        <h3 class="card-title">Moving to a new device?</h3>
+        <p class="body-sm">Use the encrypted backup archive, verified before restore.</p>
+      </a>
+    </div>
+  </div>
+</section>

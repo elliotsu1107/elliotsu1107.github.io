@@ -1,0 +1,87 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">CHANGELOG</p>
+    <h1 class="page-title" id="intro-title">Changelog</h1>
+    <p class="lead">Only released versions appear here, matching the CHANGELOG in the repository.</p>
+  </div>
+</section>
+
+<section class="section" id="entries" aria-labelledby="entries-title">
+  <div class="container">
+    <h2 class="section-title" id="entries-title">Released versions</h2>
+
+    <article class="entry entry--latest">
+      <span class="accent-rule accent-rule--v" aria-hidden="true"></span>
+      <h2 class="entry-title"><span class="entry-version">0.19.0</span><span class="entry-date">2026-11-15</span></h2>
+      <ul>
+        <li>Unrecognised categories are no longer silent: they still fall back to the default category, but the result now reports how many rows were affected.</li>
+        <li>Plain CSV export and import share one column order, so the app's own export can be imported back.</li>
+        <li>The free-tier 50-row quota now applies to all three import entry points with no bypass.</li>
+        <li>Import error messages now say "data row N" instead of a physical line number that cannot be recovered.</li>
+      </ul>
+    </article>
+
+
+    <article class="entry">
+      <h2 class="entry-title"><span class="entry-version">0.18.1</span><span class="entry-date">2026-11-07</span></h2>
+      <ul>
+        <li>Open-source licences page: Settings → About now lists the BSD / MIT / Apache notices for every bundled third-party component.</li>
+        <li>The web site is live at elliotsu1107.github.io/vyku, with real version, file sizes, SHA-256 digests and download links on the download page.</li>
+        <li>Buttons no longer inherit the body-link underline; inline code now uses the monospace token; emphasis settles at weight 600.</li>
+        <li>Printing from the dark theme no longer produces light text on white paper.</li>
+        <li>Releases are now built and published automatically by GitHub Actions from a pushed tag.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <h2 class="entry-title"><span class="entry-version">0.18.0</span><span class="entry-date">2026-10-26</span></h2>
+      <ul>
+        <li>Full Clay visual migration: warm paper canvas, clay accent, serif headings and hairline layering across Windows and Android.</li>
+        <li>Three foreground calibrations so every text colour clears WCAG AA; the brand clay is preserved as the single accent.</li>
+        <li>Static web site: 18 pages in three languages, sharing the same design tokens, printable, with no external requests.</li>
+        <li>CSV import defect fixed, with header validation so an exported file cannot be silently re-imported as garbage.</li>
+      </ul>
+    </article>
+
+
+    <article class="entry">
+      <h2 class="entry-title"><span class="entry-version">0.14.1</span><span class="entry-date">2026-07-20</span></h2>
+      <ul>
+        <li>Cap the backup file size, ZIP entry count, declared uncompressed total and compression ratio, lowering the risk that an abnormal backup exhausts memory.</li>
+        <li>Android goes public: forms offer number, date, picker, switch and multi-line controls by field type, and focus the first error.</li>
+        <li>Attachments support camera capture, image picking and file picking, with SHA-256 verified before and after storage and partial files cleaned up on failure.</li>
+        <li>Windows and Android share the schema 3 encrypted backup; a restore verifies the database and attachments first and rolls back safely on failure.</li>
+        <li>Settings opens the Android data tools, and adds a 24-hour automatic update check alongside the manual one.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <h2 class="entry-title"><span class="entry-version">0.13.0</span><span class="entry-date">2026-07-15</span></h2>
+      <ul>
+        <li>Android MVP: a new platform project with navigation into assets, reminders and settings.</li>
+        <li>Asset create, view, edit and delete, plus search filtering and a jump from a reminder to its asset.</li>
+        <li>In-app image preview, while PDFs and documents open in Android system apps.</li>
+        <li>Data lives in the app's private directory, with Android Auto Backup turned off.</li>
+        <li>Three languages filled in, and an off-network cold start accepted on Android.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <h2 class="entry-title"><span class="entry-version">0.12.0</span><span class="entry-date">2026-07-05</span></h2>
+      <ul>
+        <li>A multi-surface UI/UX baseline: consistent page margins, and one way to use cards and status components.</li>
+        <li>One core task flow across home, search, asset detail, create, edit, reminders and settings.</li>
+        <li>Required-field validation on asset forms, errors shown beside the field, and a confirmation before leaving with unsaved changes.</li>
+        <li>The home reminder entry separates expired, due soon and pending, and jumps to the related asset.</li>
+        <li>Settings groups by language and display, data and backup, import and export, version and about.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="earlier" aria-labelledby="earlier-title">
+  <div class="container">
+    <h2 class="section-title" id="earlier-title">Earlier versions</h2>
+    <p class="body-sm">Earlier versions live in the CHANGELOG at the repository root. This site keeps summaries of the three released versions, lists no draft versions, and offers no subscriptions or filters.</p>
+  </div>
+</section>

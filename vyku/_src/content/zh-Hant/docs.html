@@ -1,0 +1,133 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">DOCS</p>
+    <h1 class="page-title" id="intro-title">使用說明</h1>
+    <p class="lead">從安裝到第一次備份。目前沒有公開建置，安裝步驟在發布後適用；資料位置、備份與限制說明現在就可以對照。</p>
+    <nav class="toc" aria-label="本頁目錄">
+      <a href="#install">安裝</a>
+      <a href="#first-run">首次使用</a>
+      <a href="#data-location">資料位置</a>
+      <a href="#restore">備份與還原</a>
+      <a href="#attachments">附件與提醒</a>
+      <a href="#limits">平台與限制</a>
+    </nav>
+  </div>
+</section>
+
+<section class="section" id="install" aria-labelledby="install-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="install-title">安裝</h2>
+      <p><strong>Windows 便攜版</strong>：解壓縮發布包到任意目錄，直接執行 <code>vyku.exe</code>。便攜包內帶 <code>portable.flag</code>，資料寫在程式目錄下的 <code>data</code> 裡，整個資料夾可以一起搬走。</p>
+      <p><strong>Android</strong>：下載發布的安裝檔與同名校驗檔，先核對 SHA-256 再安裝。安裝時只暫時允許目前瀏覽器或檔案管理器「安裝未知應用程式」，完成後恢復禁止安裝設定。</p>
+      <p><strong>最低系統版本</strong>：Android 為 Android 7.0（API 24）。該值取自 <code>dist/V0.18.0-A-android/</code> 內 debug 建置的清單（<code>aapt2 dump badging</code> 輸出 <code>minSdkVersion:'24'</code>），與 <code>android/app/build.gradle.kts:52</code> 的 <code>minSdk = flutter.minSdkVersion</code>（Flutter 預設 24）一致。</p>
+      <p>Windows 方面，專案建置設定沒有宣告最低 Windows 版本（<code>windows/CMakeLists.txt</code> 與 <code>windows/runner</code> 均無版本斷言），因此本站不寫具體版本號，避免給出未經建置設定支援的承諾。</p>
+    </div>
+    <div>
+      <div class="callout co-info">
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-info"></use></svg>
+        <div>
+          <p><strong>本站為預覽版本</strong></p>
+          <p>目前不提供公開建置。上面的安裝步驟描述發布後的流程，現在沒有可下載的安裝檔。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="first-run" aria-labelledby="first-run-title">
+  <div class="container">
+    <h2 class="section-title" id="first-run-title">首次使用</h2>
+    <ol>
+      <li>啟動後先看到空清單。點新增，選擇實體、數位或檔案類資產。</li>
+      <li>填名稱和類型必填欄位；有到期日的資產順手填上日期。</li>
+      <li>需要留憑證的資產，加入拍照或檔案附件，確認校驗通過。</li>
+      <li>開啟設定，確認主題、語言與資料目錄，記下資料位置。</li>
+      <li>做一次加密備份並另存到裝置之外，作為第一條還原基線。</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="data-location" aria-labelledby="data-location-title">
+  <div class="container">
+    <h2 class="section-title" id="data-location-title">資料位置</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>形態</th><th>位置</th><th>說明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>便攜版</td><td>程式目錄下的 <code>data</code></td><td>資料跟隨資料夾移動，適合放在外接硬碟。</td></tr>
+          <tr><td>安裝版</td><td>系統應用程式文件目錄</td><td>Windows 通常為「文件」目錄，實際路徑以設定頁為準。</td></tr>
+          <tr><td>資料庫</td><td><code>vyku.sqlite</code></td><td>資產、附件索引與提醒都在這個檔案裡。</td></tr>
+          <tr><td>附件</td><td><code>vault/assets/</code></td><td>原始檔案依內容定址存放，不要在外部改名。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="code-block"><pre>&lt;程式目錄&gt;/data
+vyku.sqlite
+vault/assets/</pre></div>
+  </div>
+</section>
+
+<section class="section" id="restore" aria-labelledby="restore-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="restore-title">備份與還原</h2>
+      <ol>
+        <li>在設定裡匯出加密備份，得到一個單一檔案包，副檔名為 <code>.vbk</code>。</li>
+        <li>把備份包另存到裝置之外，並按日期命名，保留最近幾份。</li>
+        <li>還原前選擇備份包，應用程式會先驗證資料庫與附件清單和校驗值。</li>
+        <li>驗證通過才寫入；失敗時回滾到還原前的狀態，原資料不會被破壞。</li>
+      </ol>
+      <p>便攜版與安裝版之間移轉，也走同一條路徑：匯出加密備份，在另一台裝置還原。</p>
+    </div>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>限額</th><th>數值</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>單一加密備份檔案</td><td class="mono">65 MB</td></tr>
+          <tr><td>ZIP 項目數</td><td class="mono">256</td></tr>
+          <tr><td>宣告解壓縮總量</td><td class="mono">64 MB</td></tr>
+          <tr><td>單一項目壓縮率</td><td class="mono">1000×</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="attachments" aria-labelledby="attachments-title">
+  <div class="container grid l-halves">
+    <div>
+      <h2 class="section-title" id="attachments-title">附件</h2>
+      <p>拍照、選圖或選檔案都可以。附件寫入應用程式私有目錄，寫入前後各校驗一次 SHA-256，不一致就清理並回報錯誤。</p>
+      <p>健康檢查會列出缺失檔案、雜湊異常和孤兒檔案，方便你在還原前確認備份包完整。</p>
+    </div>
+    <div>
+      <h2 class="section-title">提醒</h2>
+      <p>資產可以設到期日，首頁按已過期、即將到期和待處理分組；提醒可以跳回對應資產。</p>
+      <p>Android 上第一次建立提醒時按需請求通知權限，權限恢復後會重新排程未到期提醒。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="limits" aria-labelledby="limits-title">
+  <div class="container">
+    <h2 class="section-title" id="limits-title">平台與限制</h2>
+    <div class="callout co-warning">
+      <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-alert-circle"></use></svg>
+      <div>
+        <p><strong>先確認這幾條</strong></p>
+        <p>歸嶼只在 Windows 與 Android 上建置和驗收；iOS 與 macOS 暫停。它沒有帳號，也沒有雲端同步，資料與備份都需要你自己保管。</p>
+      </div>
+    </div>
+    <ul>
+      <li>iOS 與 macOS 暫停，沒有工程、安裝檔與驗收計畫。</li>
+      <li>沒有帳號、登入與雲端同步，也沒有網頁端資料管理。</li>
+      <li>附件只在應用程式內檢視，不提供線上預覽與瀏覽器開啟。</li>
+      <li>備份沒有雲端副本；遺失備份包等同於遺失資料，請異地另存。</li>
+    </ul>
+  </div>
+</section>

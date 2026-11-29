@@ -1,0 +1,88 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">DOWNLOAD</p>
+    <h1 class="page-title" id="intro-title">Download</h1>
+    <p class="lead">Vyku has no public build yet. This page only describes the entry points and the verification flow after release, and it ships no binary files.</p>
+    <p><span class="pill pill-neutral">Not released</span></p>
+  </div>
+</section>
+
+<section class="section" id="platforms" aria-labelledby="platforms-title">
+  <div class="container">
+    <h2 class="section-title" id="platforms-title">Two platforms</h2>
+    <div class="grid l-halves">
+      <article class="card">
+        <h3 class="card-title">Windows</h3>
+        <p><span class="pill pill-neutral">Not released</span></p>
+        <p>The portable build unzips and runs, with data beside the program; the installed build writes to the system documents folder. Both run locally only.</p>
+        {{DL_WINDOWS}}
+      </article>
+      <article class="card">
+        <h3 class="card-title">Android</h3>
+        <p><span class="pill pill-neutral">Not released</span></p>
+        <p>The installer ships with a checksum file of the same name; verify SHA-256 before installing. The minimum system version is Android 7.0 (API 24).</p>
+        {{DL_ANDROID}}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="status" aria-labelledby="status-title">
+  <div class="container">
+    <h2 class="section-title" id="status-title">Release status</h2>
+    <div class="callout co-info" id="dl-status">
+      <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-info"></use></svg>
+      <div>
+        <p><strong>V0.19.0 was released on 2026-11-15; the Windows portable build and the Android package are available below.</strong></p>
+        <p>Every file ships with a matching <code>.sha256</code> file — verify it before installing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="install" aria-labelledby="install-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="install-title">Install and verify</h2>
+      <ol>
+        <li>Download the installer and the <code>.sha256</code> checksum file with the same name, and keep both in one folder.</li>
+        <li>Verify SHA-256: on Windows run <code>certutil -hashfile &lt;file&gt; SHA256</code>; on Android compare it with a file manager or a checksum tool.</li>
+        <li>On Windows, unzip and run; on Android, allow "install unknown apps" only for the install, then turn the setting back off.</li>
+        <li>On first launch, make an encrypted backup immediately and store it off the device.</li>
+      </ol>
+      <p>If verification fails, do not install: the download is incomplete or the file was replaced.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>Not offered on this page</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Any installer download link</td></tr>
+          <tr><td>Version, file name and SHA-256 values</td></tr>
+          <tr><td>A link to older release pages</td></tr>
+          <tr><td>Automatic platform detection and download</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="limits" aria-labelledby="limits-title">
+  <div class="container">
+    <h2 class="section-title" id="limits-title">Known limits</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>Limit</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>iOS / macOS paused</td><td>No project, no installer and no timeline for either.</td></tr>
+          <tr><td>No account, no cloud sync</td><td>Data stays local; move between devices with the encrypted backup archive.</td></tr>
+          <tr><td>No online preview</td><td>Attachments open in the client, not in a browser.</td></tr>
+          <tr><td>No web data management</td><td>This site is a static introduction; it uploads nothing and reads no local data.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

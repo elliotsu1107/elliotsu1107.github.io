@@ -1,0 +1,133 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">DOCS</p>
+    <h1 class="page-title" id="intro-title">Docs</h1>
+    <p class="lead">From install to the first backup. There is no public build yet, so the install steps apply after release, while the data location, backup and limits are worth checking now.</p>
+    <nav class="toc" aria-label="On this page">
+      <a href="#install">Install</a>
+      <a href="#first-run">First run</a>
+      <a href="#data-location">Data location</a>
+      <a href="#restore">Backup and restore</a>
+      <a href="#attachments">Attachments and reminders</a>
+      <a href="#limits">Platforms and limits</a>
+    </nav>
+  </div>
+</section>
+
+<section class="section" id="install" aria-labelledby="install-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="install-title">Install</h2>
+      <p><strong>Windows portable build</strong>: unzip the release into any folder and run <code>vyku.exe</code>. The portable archive carries <code>portable.flag</code>, so data is written to <code>data</code> beside the program and the whole folder moves as one.</p>
+      <p><strong>Android</strong>: download the installer and the checksum file with the same name, verify SHA-256 first, then install. Allow "install unknown apps" for the current browser or file manager only for the install, and turn the setting back off afterwards.</p>
+      <p><strong>Minimum system version</strong>: Android 7.0 (API 24). The value comes from the debug build manifest in <code>dist/V0.18.0-A-android/</code> (<code>aapt2 dump badging</code> reports <code>minSdkVersion:'24'</code>) and matches <code>minSdk = flutter.minSdkVersion</code> in <code>android/app/build.gradle.kts:52</code> (Flutter's default, 24).</p>
+      <p>On Windows, the build configuration declares no minimum Windows version (<code>windows/CMakeLists.txt</code> and <code>windows/runner</code> assert none), so this site names no version number rather than promise something the build does not support.</p>
+    </div>
+    <div>
+      <div class="callout co-info">
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-info"></use></svg>
+        <div>
+          <p><strong>This site is a preview</strong></p>
+          <p>No public build is available right now. The install steps above describe the flow after release; there is no installer to download today.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="first-run" aria-labelledby="first-run-title">
+  <div class="container">
+    <h2 class="section-title" id="first-run-title">First run</h2>
+    <ol>
+      <li>The first launch shows an empty list. Choose add, then pick a physical, digital or document asset.</li>
+      <li>Fill in the required name and type; if the asset has an expiry date, add it now.</li>
+      <li>For assets that need proof, add a photo or a file attachment and confirm the check passes.</li>
+      <li>Open settings to confirm theme, language and data folder, and note where the data lives.</li>
+      <li>Make one encrypted backup and store it off the device as your first restore baseline.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="data-location" aria-labelledby="data-location-title">
+  <div class="container">
+    <h2 class="section-title" id="data-location-title">Data location</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>Form</th><th>Location</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Portable build</td><td><code>data</code> beside the program</td><td>Data moves with the folder, which suits a portable drive.</td></tr>
+          <tr><td>Installed build</td><td>The system documents folder</td><td>On Windows this is usually Documents; the settings page shows the real path.</td></tr>
+          <tr><td>Database</td><td><code>vyku.sqlite</code></td><td>Assets, the attachment index and reminders live in this file.</td></tr>
+          <tr><td>Attachments</td><td><code>vault/assets/</code></td><td>Original files are content-addressed; do not rename them outside the app.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="code-block"><pre>&lt;program folder&gt;/data
+vyku.sqlite
+vault/assets/</pre></div>
+  </div>
+</section>
+
+<section class="section" id="restore" aria-labelledby="restore-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="restore-title">Backup and restore</h2>
+      <ol>
+        <li>In settings, export an encrypted backup to get one single-file archive with the <code>.vbk</code> extension.</li>
+        <li>Store the archive off the device, name it by date, and keep the last few copies.</li>
+        <li>Before restoring, pick the archive; the app first verifies the database, the attachment manifest and the checksums.</li>
+        <li>Only a passing archive is written; on failure it rolls back to the pre-restore state, so existing data is not damaged.</li>
+      </ol>
+      <p>Moving between the portable and installed builds uses the same path: export an encrypted backup, then restore it on the other device.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>Limit</th><th>Value</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Single encrypted backup file</td><td class="mono">65 MB</td></tr>
+          <tr><td>ZIP entries</td><td class="mono">256</td></tr>
+          <tr><td>Declared uncompressed total</td><td class="mono">64 MB</td></tr>
+          <tr><td>Single-entry compression ratio</td><td class="mono">1000×</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="attachments" aria-labelledby="attachments-title">
+  <div class="container grid l-halves">
+    <div>
+      <h2 class="section-title" id="attachments-title">Attachments</h2>
+      <p>Take a photo, pick an image or pick a file. Attachments are written to the app's private directory and SHA-256 is checked before and after; a mismatch is cleaned up and reported.</p>
+      <p>The health check lists missing files, hash mismatches and orphan files, so you can confirm an archive is complete before restoring.</p>
+    </div>
+    <div>
+      <h2 class="section-title">Reminders</h2>
+      <p>Assets can carry an expiry date; the home screen groups them as expired, due soon and pending, and a reminder can jump back to its asset.</p>
+      <p>On Android the first reminder requests notification permission as needed, and pending reminders are rescheduled once permission is restored.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="limits" aria-labelledby="limits-title">
+  <div class="container">
+    <h2 class="section-title" id="limits-title">Platforms and limits</h2>
+    <div class="callout co-warning">
+      <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-alert-circle"></use></svg>
+      <div>
+        <p><strong>Check these first</strong></p>
+        <p>Vyku is built and accepted on Windows and Android only; iOS and macOS are paused. It has no account and no cloud sync, so your data and backups are yours to keep.</p>
+      </div>
+    </div>
+    <ul>
+      <li>iOS and macOS are paused: no project, no installer and no acceptance plan.</li>
+      <li>No account, sign-in or cloud sync, and no web data management.</li>
+      <li>Attachments open in the client only, with no online preview or browser access.</li>
+      <li>Backups have no cloud copy; losing the archive means losing the data, so keep a copy off-site.</li>
+    </ul>
+  </div>
+</section>

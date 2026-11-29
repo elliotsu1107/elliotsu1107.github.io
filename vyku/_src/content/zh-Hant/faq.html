@@ -1,0 +1,58 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">FAQ</p>
+    <h1 class="page-title" id="intro-title">常見問題</h1>
+    <p class="lead">九個問題，按平台、資料、備份、附件、提醒、交換與限制排列。每條答案都只描述已經實現的行為。</p>
+  </div>
+</section>
+
+<section class="section" id="questions" aria-labelledby="questions-title">
+  <div class="container">
+    <h2 class="section-title" id="questions-title">問題與回答</h2>
+    <div class="faq">
+      <details id="platform">
+        <summary>歸嶼支援哪些平台？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>Windows 與 Android。兩個平台的建置與驗收同步進行，備份格式互通。iOS 與 macOS 暫停：沒有工程、安裝檔與驗收計畫，也沒有恢復時程。</p>
+      </details>
+      <details id="cloud">
+        <summary>資料會上傳到雲端嗎？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>不會。歸嶼沒有帳號，也沒有雲端同步和雲端備份：資料庫、附件和備份包都只存在於你的裝置與你自行保存的位置。唯一會連網的動作是版本檢查，它只存取公開的穩定版本介面，不上傳裝置、資產或使用資料。</p>
+      </details>
+      <details id="data">
+        <summary>資料具體存放在哪裡？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>便攜版寫在程式目錄下的 <code>data</code>；安裝版寫在系統應用程式文件目錄。資料庫檔案是 <code>vyku.sqlite</code>，附件在 <code>vault/assets/</code> 下。便攜版和安裝版不要手動混用資料庫檔案，移轉請走加密備份包。</p>
+      </details>
+      <details id="restore">
+        <summary>備份和還原怎麼做？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>備份匯出為 AES-256-GCM 加密的單一檔案包，包含資料庫、附件清單、大小與 SHA-256。還原時先驗證，驗證通過才寫入；失敗會自動回滾到還原前狀態。單一備份檔案最大 65 MB，ZIP 最多 256 個項目，宣告解壓縮總量最大 64 MB，單一項目壓縮率不超過 1000 倍。</p>
+      </details>
+      <details id="attachments">
+        <summary>附件放在哪裡，怎麼檢視？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>附件寫入應用程式私有目錄的 <code>vault/assets/</code>，依內容定址存放。寫入前後各校驗一次 SHA-256，不一致會清理並回報錯誤。檢視發生在應用程式內：圖片有應用程式內預覽，PDF 與文件交由系統應用程式開啟。</p>
+      </details>
+      <details id="reminders">
+        <summary>到期提醒怎麼觸發？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>給資產填寫到期日後，首頁按已過期、即將到期和待處理分組，點開可以回到對應資產。Android 第一次建立提醒時按需請求通知權限，權限恢復後會重新排程未到期提醒。</p>
+      </details>
+      <details id="export">
+        <summary>可以匯入匯出嗎？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>可以。CSV 與 JSON 用於明文資料交換，適合自己核對或搬到表格裡；加密備份包用於完整移轉與還原。注意匯入匯出不包含附件二進位，附件要隨備份包一起走。</p>
+      </details>
+      <details id="updates">
+        <summary>怎麼知道有沒有新版本？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>設定頁提供自動與手動兩條路徑：每 24 小時自動檢查一次，也可以手動檢查。檢查只存取公開的穩定版本資訊，不上傳任何裝置或使用資料。</p>
+      </details>
+      <details id="limits">
+        <summary>目前有哪些已知限制？<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>iOS 與 macOS 暫停；沒有帳號與雲端同步，也沒有網頁端資料管理；附件不能在線上預覽；備份沒有雲端副本，需要你自己異地保存。目前版本 V0.19.0 已公開，可從下載頁取得。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <h2 class="section-title" id="contact-title">仍未解決</h2>
+    <p>FAQ 未涵蓋的問題，可以在版本發布後透過倉庫 Issues 回饋。本站不提供表單、客服入口與外部連結。</p>
+  </div>
+</section>

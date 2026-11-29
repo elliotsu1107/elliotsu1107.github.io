@@ -1,0 +1,88 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">DOWNLOAD</p>
+    <h1 class="page-title" id="intro-title">下載</h1>
+    <p class="lead">歸嶼已發布 V0.19.0（2026-11-15），可在本頁下載 Windows 便攜版與 Android 安裝檔；每個檔案都附同名 <code>.sha256</code> 校驗檔。</p>
+    <p><span class="pill pill-neutral">已發布 V0.19.0</span></p>
+  </div>
+</section>
+
+<section class="section" id="platforms" aria-labelledby="platforms-title">
+  <div class="container">
+    <h2 class="section-title" id="platforms-title">兩個平台</h2>
+    <div class="grid l-halves">
+      <article class="card">
+        <h3 class="card-title">Windows</h3>
+        <p><span class="pill pill-neutral">已發布 V0.19.0</span></p>
+        <p>便攜版解壓即用，資料跟隨程式目錄；安裝版寫入系統應用程式文件目錄。兩個形態都只在本機執行。</p>
+        {{DL_WINDOWS}}
+      </article>
+      <article class="card">
+        <h3 class="card-title">Android</h3>
+        <p><span class="pill pill-neutral">已發布 V0.19.0</span></p>
+        <p>安裝檔與同名校驗檔一起發布，安裝前核對 SHA-256；最低系統版本為 Android 7.0（API 24）。</p>
+        {{DL_ANDROID}}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="status" aria-labelledby="status-title">
+  <div class="container">
+    <h2 class="section-title" id="status-title">發布狀態</h2>
+    <div class="callout co-info" id="dl-status">
+      <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-info"></use></svg>
+      <div>
+        <p><strong>目前版本 V0.19.0，發布於 2026-11-15。</strong></p>
+        <p>每個檔案都附帶 SHA-256 校驗檔，安裝前請先核對。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="install" aria-labelledby="install-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="install-title">安裝與校驗</h2>
+      <ol>
+        <li>下載安裝檔與同名 <code>.sha256</code> 校驗檔，兩者放在同一個目錄。</li>
+        <li>核對 SHA-256：Windows 用 <code>certutil -hashfile &lt;檔案&gt; SHA256</code>，Android 用檔案管理器或校驗工具比對。</li>
+        <li>Windows 解壓執行；Android 只暫時允許「安裝未知應用程式」，完成後恢復禁止安裝設定。</li>
+        <li>首次啟動後立刻做一份加密備份，並另存到裝置之外。</li>
+      </ol>
+      <p>校驗不通過就不要安裝：這代表下載不完整，或者檔案被替換過。</p>
+    </div>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>本頁不提供的內容</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>任何安裝檔下載連結</td></tr>
+          <tr><td>版本號、檔案名稱與 SHA-256 數值</td></tr>
+          <tr><td>舊版本發布頁的跳轉</td></tr>
+          <tr><td>自動識別平台並下載</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="limits" aria-labelledby="limits-title">
+  <div class="container">
+    <h2 class="section-title" id="limits-title">已知限制</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>限制</th><th>說明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>iOS / macOS 暫停</td><td>沒有工程與安裝檔，也沒有恢復時程。</td></tr>
+          <tr><td>無帳號，也無雲端同步</td><td>資料只在本機，跨裝置移轉靠加密備份包。</td></tr>
+          <tr><td>無線上預覽</td><td>附件只在應用程式內開啟，瀏覽器不能檢視。</td></tr>
+          <tr><td>Web 端不管理資料</td><td>本站只是靜態介紹頁，不上傳也不讀取任何本機資料。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,312 @@
+{
+  "site": {
+    "name": "Vyku",
+    "version": "V0.18.0",
+    "stage": "V0.18.0-B",
+    "themeKey": "vyku.site.theme"
+  },
+  "release": {
+    "status": "published",
+    "versionLabel": "V0.19.0",
+    "platforms": {
+      "windows": {
+        "available": true,
+        "url": "https://github.com/elliotsu1107/vyku-releases/releases/download/v0.19.0/vyku-v0.19.0-windows-x64-portable.zip",
+        "sha256": "3ffe9c372c7f3c24f3b57ba118fb7f2e543f8fd49d7f4001769a67d048084023",
+        "size": "约 15 MB"
+      },
+      "android": {
+        "available": true,
+        "url": "https://github.com/elliotsu1107/vyku-releases/releases/download/v0.19.0/vyku-v0.19.0-android.apk",
+        "sha256": "83866ef9790132606acc722cdb87f92cb76cce843f14d281143156ed99d63533",
+        "size": "约 66 MB"
+      }
+    },
+    "publishedAt": "2026-11-15"
+  },
+  "languages": [
+    {
+      "code": "zh-Hans",
+      "dir": "",
+      "label": "简",
+      "name": "简体中文",
+      "brand": "归屿"
+    },
+    {
+      "code": "zh-Hant",
+      "dir": "zh-Hant/",
+      "label": "繁",
+      "name": "繁體中文",
+      "brand": "歸嶼"
+    },
+    {
+      "code": "en",
+      "dir": "en/",
+      "label": "EN",
+      "name": "English",
+      "brand": "归屿"
+    }
+  ],
+  "pages": [
+    "index",
+    "features",
+    "docs",
+    "download",
+    "changelog",
+    "faq"
+  ],
+  "nav": {
+    "zh-Hans": [
+      [
+        "index",
+        "首页"
+      ],
+      [
+        "features",
+        "功能说明"
+      ],
+      [
+        "docs",
+        "使用文档"
+      ],
+      [
+        "download",
+        "下载"
+      ],
+      [
+        "changelog",
+        "更新日志"
+      ],
+      [
+        "faq",
+        "常见问题"
+      ]
+    ],
+    "zh-Hant": [
+      [
+        "index",
+        "首頁"
+      ],
+      [
+        "features",
+        "功能說明"
+      ],
+      [
+        "docs",
+        "使用說明"
+      ],
+      [
+        "download",
+        "下載"
+      ],
+      [
+        "changelog",
+        "更新日誌"
+      ],
+      [
+        "faq",
+        "常見問題"
+      ]
+    ],
+    "en": [
+      [
+        "index",
+        "Home"
+      ],
+      [
+        "features",
+        "Features"
+      ],
+      [
+        "docs",
+        "Docs"
+      ],
+      [
+        "download",
+        "Download"
+      ],
+      [
+        "changelog",
+        "Changelog"
+      ],
+      [
+        "faq",
+        "FAQ"
+      ]
+    ]
+  },
+  "footer": {
+    "zh-Hans": {
+      "site": [
+        "features",
+        "docs",
+        "download"
+      ],
+      "info": [
+        "changelog",
+        "faq"
+      ]
+    },
+    "zh-Hant": {
+      "site": [
+        "features",
+        "docs",
+        "download"
+      ],
+      "info": [
+        "changelog",
+        "faq"
+      ]
+    },
+    "en": {
+      "site": [
+        "features",
+        "docs",
+        "download"
+      ],
+      "info": [
+        "changelog",
+        "faq"
+      ]
+    }
+  },
+  "meta": {
+    "zh-Hans": {
+      "index": {
+        "title": "归屿 Vyku — 家庭数字资产中枢",
+        "desc": "归屿是本地优先的家庭数字资产中枢：统一管理设备、账号、订阅、证件与文件，支持附件、到期提醒和加密备份，数据只在本机。"
+      },
+      "features": {
+        "title": "功能说明 · 归屿 Vyku",
+        "desc": "归屿已实现的能力：资产管理、附件、到期提醒、本地搜索、加密备份、备份验证、附件健康检查与导入导出，以及每一项的边界。"
+      },
+      "docs": {
+        "title": "使用文档 · 归屿 Vyku",
+        "desc": "归屿的安装、首次使用、数据位置、备份与恢复、附件与提醒、平台与限制说明，并注明最低系统版本的构建配置出处。"
+      },
+      "download": {
+        "title": "下载 · 归屿 Vyku",
+        "desc": "归屿已发布 V0.19.0：Windows 便携版与 Android 安装包可下载，每个文件附 SHA-256 校验文件；这里说明安装与校验流程，以及当前已知限制。"
+      },
+      "changelog": {
+        "title": "更新日志 · 归屿 Vyku",
+        "desc": "归屿已发布版本的更新记录：0.14.1、0.13.0、0.12.0，与仓库 CHANGELOG 保持一致。"
+      },
+      "faq": {
+        "title": "常见问题 · 归屿 Vyku",
+        "desc": "关于归屿平台支持、数据位置、备份恢复、附件、提醒、导入导出与版本检查的九个问题。"
+      }
+    },
+    "zh-Hant": {
+      "index": {
+        "title": "歸嶼 Vyku — 家庭數位資產中樞",
+        "desc": "歸嶼是本地優先的家庭數位資產中樞：統一管理裝置、帳號、訂閱、證件與檔案，支援附件、到期提醒和加密備份，資料只在本機。"
+      },
+      "features": {
+        "title": "功能說明 · 歸嶼 Vyku",
+        "desc": "歸嶼已實現的能力：資產管理、附件、到期提醒、本機搜尋、加密備份、備份驗證、附件健康檢查與匯入匯出，以及每一項的邊界。"
+      },
+      "docs": {
+        "title": "使用說明 · 歸嶼 Vyku",
+        "desc": "歸嶼的安裝、首次使用、資料位置、備份與還原、附件與提醒、平台與限制說明，並註明最低系統版本的建置設定出處。"
+      },
+      "download": {
+        "title": "下載 · 歸嶼 Vyku",
+        "desc": "歸嶼已發布 V0.19.0：Windows 便攜版與 Android 安裝檔可下載，每個檔案附 SHA-256 校驗檔；這裡說明安裝與校驗流程，以及目前已知限制。"
+      },
+      "changelog": {
+        "title": "更新日誌 · 歸嶼 Vyku",
+        "desc": "歸嶼已發布版本的更新記錄：0.14.1、0.13.0、0.12.0，與倉庫 CHANGELOG 保持一致。"
+      },
+      "faq": {
+        "title": "常見問題 · 歸嶼 Vyku",
+        "desc": "關於歸嶼平台支援、資料位置、備份還原、附件、提醒、匯入匯出與版本檢查的九個問題。"
+      }
+    },
+    "en": {
+      "index": {
+        "title": "Vyku — a home for your family's digital assets",
+        "desc": "Vyku is a local-first home for family digital assets: devices, accounts, subscriptions, documents and files, with attachments, reminders and encrypted backups."
+      },
+      "features": {
+        "title": "Features · Vyku",
+        "desc": "What Vyku already does: assets, attachments, expiry reminders, local search, encrypted backups, backup verification, attachment health checks and import/export, with limits."
+      },
+      "docs": {
+        "title": "Docs · Vyku",
+        "desc": "Install, first run, data locations, backup and restore, attachments and reminders, platforms and limits, including where the minimum Android version comes from."
+      },
+      "download": {
+        "title": "Download · Vyku",
+        "desc": "Vyku V0.19.0 is out: the Windows portable build and the Android package are downloadable, each with a SHA-256 checksum. Here is how installation and verification work, plus current limits."
+      },
+      "changelog": {
+        "title": "Changelog · Vyku",
+        "desc": "Released Vyku versions: 0.14.1, 0.13.0 and 0.12.0, matching the repository CHANGELOG."
+      },
+      "faq": {
+        "title": "FAQ · Vyku",
+        "desc": "Nine answers about Vyku platforms, data location, backup and restore, attachments, reminders, import/export and update checks."
+      }
+    }
+  },
+  "ui": {
+    "zh-Hans": {
+      "skip": "跳到主要内容",
+      "navLabel": "主导航",
+      "navScroll": "导航条可横向滚动，查看全部项目",
+      "langLabel": "语言切换",
+      "theme": "主题",
+      "themeLight": "当前浅色",
+      "themeDark": "当前深色",
+      "footerSite": "站点",
+      "footerInfo": "信息",
+      "footerTagline": "本地优先的家庭数字资产中枢，数据只在本机。",
+      "footerLegal": "© 2026 归屿 Vyku",
+      "footerPreview": "V0.19.0 · 2026-11-15 发布",
+      "footerBackup": "备份与恢复",
+      "footerLimits": "平台与限制",
+      "unavailable": "暂无可用构建",
+      "notReleased": "已发布",
+      "downloadLabel": "下载安装包"
+    },
+    "zh-Hant": {
+      "skip": "跳至主要內容",
+      "navLabel": "主導覽",
+      "navScroll": "導覽列可橫向捲動，檢視全部項目",
+      "langLabel": "語言切換",
+      "theme": "主題",
+      "themeLight": "目前淺色",
+      "themeDark": "目前深色",
+      "footerSite": "站點",
+      "footerInfo": "資訊",
+      "footerTagline": "本機優先的家庭數位資產中樞，資料只在本機。",
+      "footerLegal": "© 2026 歸嶼 Vyku",
+      "footerPreview": "V0.19.0 · 2026-11-15 發布",
+      "footerBackup": "備份與還原",
+      "footerLimits": "平台與限制",
+      "unavailable": "暫無可用建置",
+      "notReleased": "已發布",
+      "downloadLabel": "下載安裝檔"
+    },
+    "en": {
+      "skip": "Skip to main content",
+      "navLabel": "Main",
+      "navScroll": "Navigation scrolls sideways; scroll to see every item",
+      "langLabel": "Language",
+      "theme": "Theme",
+      "themeLight": "Currently light",
+      "themeDark": "Currently dark",
+      "footerSite": "Site",
+      "footerInfo": "Info",
+      "footerTagline": "A local-first home for family digital assets. Data stays on your machine.",
+      "footerLegal": "© 2026 Vyku",
+      "footerPreview": "V0.19.0 · released 2026-11-15",
+      "footerBackup": "Backup and restore",
+      "footerLimits": "Platforms and limits",
+      "unavailable": "No build available",
+      "notReleased": "Released",
+      "downloadLabel": "Download package"
+    }
+  }
+}

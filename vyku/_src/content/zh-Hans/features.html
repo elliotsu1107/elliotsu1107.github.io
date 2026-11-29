@@ -1,0 +1,141 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">FEATURES</p>
+    <h1 class="page-title" id="intro-title">功能说明</h1>
+    <p class="lead">下面六项能力都已经在 Windows 与 Android 版本里实现。每一项后面都写了它不做什么，方便你判断是否合用。</p>
+  </div>
+</section>
+
+<section class="section" id="numbers" aria-labelledby="numbers-title">
+  <div class="container">
+    <h2 class="section-title" id="numbers-title">三个数字</h2>
+    <span class="accent-rule" aria-hidden="true"></span>
+    <div class="grid l-thirds">
+      <div>
+        <p class="stat">3</p>
+        <p class="body-sm">大类资产：实体、数字与文件，共用一套字段。</p>
+      </div>
+      <div>
+        <p class="stat">0</p>
+        <p class="body-sm">次云端上传：数据库、附件与使用数据都不离开设备。</p>
+      </div>
+      <div>
+        <p class="stat">1</p>
+        <p class="body-sm">个本地数据库文件，备份与恢复都以它为中心。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="capabilities" aria-labelledby="capabilities-title">
+  <div class="container">
+    <h2 class="section-title" id="capabilities-title">六项能力与它们的边界</h2>
+    <div class="grid l-thirds">
+      <article class="card">
+        <h3 class="card-title">资产管理</h3>
+        <p>设备、账号、订阅、域名、服务器、证件和文件都能建条目，字段随类型切换，列表与搜索共用同一套数据。</p>
+        <p class="body-sm">边界：不做资产之间的依赖图，也不做批量导入图片。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">附件管理</h3>
+        <p>拍照、选图或选文件后，附件写入应用私有目录；入库前后各校验一次 SHA-256，失败时清理不完整文件。</p>
+        <p class="body-sm">边界：附件只看不编辑，不提供在线协作。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">到期提醒</h3>
+        <p>保修、域名和订阅可以设到期日，首页按已过期、即将到期和待处理分组；Android 上权限恢复后会重新调度。</p>
+        <p class="body-sm">边界：只做本机通知，不发短信或邮件。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">本地搜索</h3>
+        <p>搜索直接查询本机数据库，名称、备注和分类都能匹配，断网时结果不变。</p>
+        <p class="body-sm">边界：不做全文检索索引，也不检索附件内容。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">加密备份与恢复</h3>
+        <p>AES-256-GCM 加密的单文件备份，包含数据库、附件清单与校验值；恢复前验证，失败时安全回滚。</p>
+        <p class="body-sm">边界：备份需要你自己保管，没有云端副本。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">导入导出与版本检查</h3>
+        <p>CSV 与 JSON 用于明文交换；附件健康检查能发现缺失、哈希异常和孤儿文件；版本检查只访问公开接口。</p>
+        <p class="body-sm">边界：导入导出不含附件二进制，也不做跨设备同步。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="assets" aria-labelledby="assets-title">
+  <div class="container">
+    <h2 class="section-title" id="assets-title">三类资产怎么分</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>类型</th><th>示例</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>实体资产</td><td>手机、电脑、NAS、相机、家电</td><td>有保修期和存放位置，适合记录购买与维修信息。</td></tr>
+          <tr><td>数字资产</td><td>账号、订阅服务、域名、VPS / 服务器</td><td>有续费周期和绑定邮箱，适合设置到期提醒。</td></tr>
+          <tr><td>文件资产</td><td>证件、合同、发票、保修单、保险</td><td>以附件为主体，适合记录编号与有效期。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="workflow" aria-labelledby="workflow-title">
+  <div class="container">
+    <h2 class="section-title" id="workflow-title">一次完整的使用流程</h2>
+    <ol class="grid l-quad steps">
+      <li>
+        <span class="step-num">01</span>
+        <h3 class="sub-title">建立资产</h3>
+        <p>选类型、填名称与关键日期，其余字段按需补充。</p>
+      </li>
+      <li>
+        <span class="step-num">02</span>
+        <h3 class="sub-title">补上附件</h3>
+        <p>拍照或选文件，系统校验后写入私有目录。</p>
+      </li>
+      <li>
+        <span class="step-num">03</span>
+        <h3 class="sub-title">设置提醒</h3>
+        <p>填到期日，首页按紧急程度自动分组。</p>
+      </li>
+      <li>
+        <span class="step-num">04</span>
+        <h3 class="sub-title">定期备份</h3>
+        <p>导出加密备份包并另存，换设备时用它恢复。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="limits" aria-labelledby="limits-title">
+  <div class="container">
+    <h2 class="section-title" id="limits-title">能力边界</h2>
+    <div class="callout co-warning">
+      <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-alert-triangle"></use></svg>
+      <div>
+        <p><strong>这一版不提供的</strong></p>
+        <p>归屿没有账号，也没有云同步和网页端数据管理。它不会替你保管数据，数据始终在你的设备与你自己保存的备份里。</p>
+      </div>
+    </div>
+    <ul>
+      <li>没有在线预览与浏览器访问：附件只在客户端内查看。</li>
+      <li>没有多设备同步：跨设备迁移请使用加密备份包。</li>
+      <li>没有价格与订阅：这一版不涉及购买、会员或增值服务。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="next" aria-labelledby="next-title">
+  <div class="container">
+    <h2 class="section-title" id="next-title">下一步</h2>
+    <p>想先看数据放在哪里、备份怎么做，读使用文档；想确认当前是否有可安装的构建，看下载页。</p>
+    <div class="btn-row">
+      <a class="btn btn-secondary" href="docs.html">阅读使用文档</a>
+      <a class="btn btn-secondary" href="download.html">查看下载说明</a>
+    </div>
+  </div>
+</section>

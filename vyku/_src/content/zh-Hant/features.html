@@ -1,0 +1,141 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">FEATURES</p>
+    <h1 class="page-title" id="intro-title">功能說明</h1>
+    <p class="lead">下面六項能力都已經在 Windows 與 Android 版本裡實現。每一項後面都寫了它不做什麼，方便你判斷是否合用。</p>
+  </div>
+</section>
+
+<section class="section" id="numbers" aria-labelledby="numbers-title">
+  <div class="container">
+    <h2 class="section-title" id="numbers-title">三個數字</h2>
+    <span class="accent-rule" aria-hidden="true"></span>
+    <div class="grid l-thirds">
+      <div>
+        <p class="stat">3</p>
+        <p class="body-sm">大類資產：實體、數位與檔案，共用一套欄位。</p>
+      </div>
+      <div>
+        <p class="stat">0</p>
+        <p class="body-sm">次雲端上傳：資料庫、附件與使用資料都不離開裝置。</p>
+      </div>
+      <div>
+        <p class="stat">1</p>
+        <p class="body-sm">個本機資料庫檔案，備份與還原都以它為中心。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="capabilities" aria-labelledby="capabilities-title">
+  <div class="container">
+    <h2 class="section-title" id="capabilities-title">六項能力與它們的邊界</h2>
+    <div class="grid l-thirds">
+      <article class="card">
+        <h3 class="card-title">資產管理</h3>
+        <p>裝置、帳號、訂閱、網域、伺服器、證件和檔案都能建條目，欄位隨類型切換，清單與搜尋共用同一套資料。</p>
+        <p class="body-sm">邊界：不做資產之間的相依圖，也不做批次匯入圖片。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">附件管理</h3>
+        <p>拍照、選圖或選檔案後，附件寫入應用程式私有目錄；寫入前後各校驗一次 SHA-256，失敗時清理不完整檔案。</p>
+        <p class="body-sm">邊界：附件只看不編輯，不提供線上協作。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">到期提醒</h3>
+        <p>保固、網域和訂閱可以設到期日，首頁按已過期、即將到期和待處理分組；Android 上權限恢復後會重新排程。</p>
+        <p class="body-sm">邊界：只做本機通知，不發簡訊或電子郵件。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">本機搜尋</h3>
+        <p>搜尋直接查詢本機資料庫，名稱、備註和分類都能比對，斷網時結果不變。</p>
+        <p class="body-sm">邊界：不做全文檢索索引，也不檢索附件內容。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">加密備份與還原</h3>
+        <p>AES-256-GCM 加密的單一檔案備份，包含資料庫、附件清單與校驗值；還原前驗證，失敗時安全回滾。</p>
+        <p class="body-sm">邊界：備份需要你自己保管，沒有雲端副本。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">匯入匯出與版本檢查</h3>
+        <p>CSV 與 JSON 用於明文交換；附件健康檢查能找到缺失、雜湊異常和孤兒檔案；版本檢查只存取公開介面。</p>
+        <p class="body-sm">邊界：匯入匯出不含附件二進位，也不做跨裝置同步。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="assets" aria-labelledby="assets-title">
+  <div class="container">
+    <h2 class="section-title" id="assets-title">三類資產怎麼分</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>類型</th><th>範例</th><th>說明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>實體資產</td><td>手機、電腦、NAS、相機、家電</td><td>有保固期和存放位置，適合記錄購買與維修資訊。</td></tr>
+          <tr><td>數位資產</td><td>帳號、訂閱服務、網域、VPS / 伺服器</td><td>有續約週期和綁定信箱，適合設定到期提醒。</td></tr>
+          <tr><td>檔案資產</td><td>證件、合約、發票、保固單、保險</td><td>以附件為主體，適合記錄編號與有效期限。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="workflow" aria-labelledby="workflow-title">
+  <div class="container">
+    <h2 class="section-title" id="workflow-title">一次完整的使用流程</h2>
+    <ol class="grid l-quad steps">
+      <li>
+        <span class="step-num">01</span>
+        <h3 class="sub-title">建立資產</h3>
+        <p>選類型、填名稱與關鍵日期，其餘欄位按需補充。</p>
+      </li>
+      <li>
+        <span class="step-num">02</span>
+        <h3 class="sub-title">補上附件</h3>
+        <p>拍照或選檔案，系統校驗後寫入私有目錄。</p>
+      </li>
+      <li>
+        <span class="step-num">03</span>
+        <h3 class="sub-title">設定提醒</h3>
+        <p>填到期日，首頁按緊急程度自動分組。</p>
+      </li>
+      <li>
+        <span class="step-num">04</span>
+        <h3 class="sub-title">定期備份</h3>
+        <p>匯出加密備份包並另存，換裝置時用它還原。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="limits" aria-labelledby="limits-title">
+  <div class="container">
+    <h2 class="section-title" id="limits-title">能力邊界</h2>
+    <div class="callout co-warning">
+      <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-alert-triangle"></use></svg>
+      <div>
+        <p><strong>這一版不提供的</strong></p>
+        <p>歸嶼沒有帳號，也沒有雲端同步和網頁端資料管理。它不會替你保管資料，資料始終在你的裝置與你自己保存的備份裡。</p>
+      </div>
+    </div>
+    <ul>
+      <li>沒有線上預覽與瀏覽器存取：附件只在應用程式內檢視。</li>
+      <li>沒有多裝置同步：跨裝置移轉請使用加密備份包。</li>
+      <li>沒有價格與訂閱：這一版不涉及購買、會員或加值服務。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="next" aria-labelledby="next-title">
+  <div class="container">
+    <h2 class="section-title" id="next-title">下一步</h2>
+    <p>想先看資料放在哪裡、備份怎麼做，讀使用說明；想確認目前是否有可安裝的建置，看下載頁。</p>
+    <div class="btn-row">
+      <a class="btn btn-secondary" href="docs.html">閱讀使用說明</a>
+      <a class="btn btn-secondary" href="download.html">查看下載說明</a>
+    </div>
+  </div>
+</section>

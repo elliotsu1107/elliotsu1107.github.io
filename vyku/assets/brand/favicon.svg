@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="归屿 Vyku">
+  <rect x="0" y="0" width="64" height="64" rx="14.40" ry="14.40" fill="#141413"/>
+  <g stroke-linecap="round">
+    <line x1="5.44" y1="36.80" x2="58.56" y2="36.80" stroke="#FAF9F5" stroke-width="3.07"/>
+    <path d="M 10.88 36.80 C 17.32 29.26, 23.04 24.64, 27.84 24.64 C 34.56 24.64, 37.44 32.09, 40.96 31.68 C 45.76 33.11, 48.96 36.80, 53.12 36.80 Z" fill="#D97757" stroke="none"/>
+    <line x1="19.20" y1="42.56" x2="44.80" y2="42.56" stroke="#FAF9F5" stroke-opacity="0.34" stroke-width="1.79"/>
+  </g>
+</svg>

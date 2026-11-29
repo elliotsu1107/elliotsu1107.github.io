@@ -1,0 +1,152 @@
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="container">
+    <p class="eyebrow">LOCAL-FIRST · FAMILY ASSETS</p>
+    <h1 class="display" id="hero-title">家庭资产，安放在你自己的设备上</h1>
+    <p class="lead">归屿把设备、账号、订阅、证件和文件收进一处，为它们附上附件、到期提醒和加密备份。数据只在本机，没有账号，也没有云端上传。</p>
+    <div class="btn-row">
+      <a class="btn btn-accent" href="features.html">查看功能说明</a>
+      <a class="btn btn-secondary" href="docs.html">阅读使用文档</a>
+    </div>
+    <div class="platform-strip">Windows · Android ｜ iOS / macOS 暂停 ｜ 简体中文 · 繁體中文 · English</div>
+  </div>
+</section>
+
+<section class="section" id="values" aria-labelledby="values-title">
+  <div class="container">
+    <h2 class="section-title" id="values-title">三个设计取舍</h2>
+    <div class="grid l-thirds">
+      <article class="card">
+        <h3 class="card-title">本地优先</h3>
+        <p>数据库、附件和备份都留在你的设备上。断网时，资产、提醒和搜索照常工作，功能不因网络降级。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">统一归处</h3>
+        <p>实体资产、数字账号和文件资产共用一套字段与附件，续费日期和保修期不再散落在备忘录里。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">到期提醒</h3>
+        <p>订阅、域名和保修到期前进入提醒列表，点开即可回到对应资产，处理后可以标记完成。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="assets" aria-labelledby="assets-title">
+  <div class="container">
+    <h2 class="section-title" id="assets-title">三类资产，一套字段</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>类型</th><th>示例</th><th>常用字段</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>实体资产</td><td>手机、电脑、NAS、相机、家电</td><td>购买日期、保修期、存放位置</td></tr>
+          <tr><td>数字资产</td><td>账号、订阅服务、域名、VPS / 服务器</td><td>续费日期、绑定邮箱、到期提醒</td></tr>
+          <tr><td>文件资产</td><td>证件、合同、发票、保修单、保险</td><td>证件号码、有效期、附件</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="boundary" aria-labelledby="boundary-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="boundary-title">数据边界</h2>
+      <p>归屿没有账号系统，也没有云同步。第一次启动时，它只在你指定的目录里创建一个 SQLite 数据库和一个附件目录。</p>
+      <p>备份是 AES-256-GCM 加密的单文件包，包含数据库、附件清单、大小和 SHA-256 校验值；恢复前先验证，失败时自动回滚。</p>
+      <p>唯一会联网的动作是版本检查：只访问公开的 GitHub latest release 接口，不上传设备、资产或使用数据。</p>
+    </div>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>项目</th><th>实际行为</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>存储位置</td><td>本机数据目录，见使用文档</td></tr>
+          <tr><td>备份格式</td><td>schema 3 加密单文件，Windows 与 Android 通用</td></tr>
+          <tr><td>上传行为</td><td>不上传数据库、附件或使用数据</td></tr>
+          <tr><td>网络请求</td><td>仅版本检查访问公开接口</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="capabilities" aria-labelledby="capabilities-title">
+  <div class="container">
+    <h2 class="section-title" id="capabilities-title">六项已经实现的能力</h2>
+    <ul class="grid l-thirds check-list">
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">资产管理</h3><p>新增、编辑、删除与分类，字段随资产类型切换。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">附件管理</h3><p>拍照或选择文件，入库前后校验 SHA-256，失败时清理残留。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">到期提醒</h3><p>保修、域名与订阅到期提醒，Android 上支持通知权限恢复。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">本地搜索</h3><p>在本机数据库中查找资产，不经过网络。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">加密备份</h3><p>AES-256-GCM 备份，恢复前验证，失败时回滚。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">导入导出</h3><p>CSV / JSON 明文交换，以及公开稳定版本的版本检查。</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="platforms" aria-labelledby="platforms-title">
+  <div class="container grid l-halves">
+    <div>
+      <h2 class="section-title" id="platforms-title">三种语言</h2>
+      <p>界面提供简体中文、繁體中文和 English，切换后重启仍然保留。</p>
+      <p>文档、更新日志和常见问题在三种语言下结构一致，术语与版本号互相对得上。</p>
+    </div>
+    <div>
+      <h2 class="section-title">两个平台</h2>
+      <p>归屿目前在 Windows 与 Android 上构建和验收。iOS 与 macOS 暂停，不提供工程与安装包。</p>
+      <p>两个平台共用 schema 3 加密备份，可以按加密备份包在设备之间迁移数据。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="release" aria-labelledby="release-title">
+  <div class="container">
+    <h2 class="section-title" id="release-title"><svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-download"></use></svg> 下载</h2>
+    <p><span class="pill pill-neutral">已发布 V0.19.0</span></p>
+    <p>当前版本 V0.19.0（2026-11-15）。下载页提供 Windows 便携版与 Android 安装包，以及安装与校验流程、当前已知限制。</p>
+    <div class="btn-row">
+      <a class="btn btn-secondary" href="download.html">查看下载说明</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq-entry" aria-labelledby="faq-entry-title">
+  <div class="container">
+    <h2 class="section-title" id="faq-entry-title">先看这三个问题</h2>
+    <div class="grid l-thirds">
+      <a class="card card--link" href="faq.html#platform">
+        <h3 class="card-title">支持哪些平台？</h3>
+        <p class="body-sm">Windows 与 Android；iOS / macOS 暂停。</p>
+      </a>
+      <a class="card card--link" href="faq.html#data">
+        <h3 class="card-title">数据存在哪里？</h3>
+        <p class="body-sm">本机目录里的数据库与附件，不上传。</p>
+      </a>
+      <a class="card card--link" href="faq.html#restore">
+        <h3 class="card-title">换设备怎么办？</h3>
+        <p class="body-sm">用加密备份包迁移，恢复前会验证。</p>
+      </a>
+    </div>
+  </div>
+</section>

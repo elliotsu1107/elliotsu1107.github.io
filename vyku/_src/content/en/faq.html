@@ -1,0 +1,58 @@
+<section class="section" id="intro" aria-labelledby="intro-title">
+  <div class="container">
+    <p class="eyebrow">FAQ</p>
+    <h1 class="page-title" id="intro-title">FAQ</h1>
+    <p class="lead">Nine questions, ordered by platform, data, backup, attachments, reminders, exchange and limits. Every answer describes behaviour that already ships.</p>
+  </div>
+</section>
+
+<section class="section" id="questions" aria-labelledby="questions-title">
+  <div class="container">
+    <h2 class="section-title" id="questions-title">Questions and answers</h2>
+    <div class="faq">
+      <details id="platform">
+        <summary>Which platforms does Vyku support?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>Windows and Android. Builds and acceptance for the two move together, and the backup format is shared. iOS and macOS are paused: no project, no installer, no acceptance plan and no timeline for resuming.</p>
+      </details>
+      <details id="cloud">
+        <summary>Is any data uploaded to the cloud?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>No. Vyku has no account, no cloud sync and no cloud backup: the database, attachments and archives exist only on your device and wherever you store them yourself. The only network call is an update check against a public stable-release endpoint, and it never uploads devices, assets or usage data.</p>
+      </details>
+      <details id="data">
+        <summary>Where exactly does the data live?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>The portable build writes to <code>data</code> beside the program; the installed build writes to the system documents folder. The database file is <code>vyku.sqlite</code> and attachments sit under <code>vault/assets/</code>. Do not mix database files between the two forms by hand — move data with the encrypted backup archive instead.</p>
+      </details>
+      <details id="restore">
+        <summary>How do backup and restore work?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>A backup exports one AES-256-GCM archive containing the database, the attachment manifest, sizes and SHA-256 values. A restore verifies first and only then writes; on failure it rolls back to the pre-restore state. One archive is at most 65 MB, with at most 256 ZIP entries, a declared uncompressed total of 64 MB and a single-entry ratio of at most 1000×.</p>
+      </details>
+      <details id="attachments">
+        <summary>Where do attachments go, and how do I view them?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>Attachments are written to <code>vault/assets/</code> in the app's private directory and stored by content. SHA-256 is checked before and after; a mismatch is cleaned up and reported. Viewing happens in the client: images have an in-app preview, and PDFs and documents open in a system app.</p>
+      </details>
+      <details id="reminders">
+        <summary>How are expiry reminders triggered?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>Once an asset has an expiry date, the home screen groups it as expired, due soon or pending, and opening one returns to its asset. On Android the first reminder requests notification permission as needed, and pending reminders are rescheduled after permission is restored.</p>
+      </details>
+      <details id="export">
+        <summary>Can I import and export?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>Yes. CSV and JSON carry plain data for your own checks or for a spreadsheet; the encrypted archive covers a full migration and restore. Import and export exclude attachment binaries, so attachments travel with the backup archive.</p>
+      </details>
+      <details id="updates">
+        <summary>How do I know a new version exists?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>Settings offers both paths: an automatic check every 24 hours, plus a manual check. The check only reads public stable-release information and uploads no device or usage data.</p>
+      </details>
+      <details id="limits">
+        <summary>What are the known limits right now?<svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-chevron-down"></use></svg></summary>
+        <p>iOS and macOS are paused; there is no account or cloud sync and no web data management; attachments cannot be previewed online; backups have no cloud copy, so keep one off-site. V0.19.0 is public and available from the download page.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <h2 class="section-title" id="contact-title">Still unresolved</h2>
+    <p>For questions this FAQ does not cover, file an issue in the repository once a release exists. This site has no form, no support channel and no external links.</p>
+  </div>
+</section>

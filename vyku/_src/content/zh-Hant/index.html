@@ -1,0 +1,152 @@
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="container">
+    <p class="eyebrow">LOCAL-FIRST · FAMILY ASSETS</p>
+    <h1 class="display" id="hero-title">家庭資產，安放在你自己的裝置上</h1>
+    <p class="lead">歸嶼把裝置、帳號、訂閱、證件和檔案收進一處，為它們附上附件、到期提醒和加密備份。資料只在本機，沒有帳號，也沒有雲端上傳。</p>
+    <div class="btn-row">
+      <a class="btn btn-accent" href="features.html">查看功能說明</a>
+      <a class="btn btn-secondary" href="docs.html">閱讀使用說明</a>
+    </div>
+    <div class="platform-strip">Windows · Android ｜ iOS / macOS 暫停 ｜ 簡體中文 · 繁體中文 · English</div>
+  </div>
+</section>
+
+<section class="section" id="values" aria-labelledby="values-title">
+  <div class="container">
+    <h2 class="section-title" id="values-title">三個設計取捨</h2>
+    <div class="grid l-thirds">
+      <article class="card">
+        <h3 class="card-title">本機優先</h3>
+        <p>資料庫、附件和備份都留在你的裝置上。斷網時，資產、提醒和搜尋照常運作，功能不因網路而降級。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">統一歸處</h3>
+        <p>實體資產、數位帳號和檔案資產共用一套欄位與附件，續約日期和保固期不再散落在備忘錄裡。</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">到期提醒</h3>
+        <p>訂閱、網域和保固到期前進入提醒清單，點開即可回到對應資產，處理後可以標記完成。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="assets" aria-labelledby="assets-title">
+  <div class="container">
+    <h2 class="section-title" id="assets-title">三類資產，一套欄位</h2>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>類型</th><th>範例</th><th>常用欄位</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>實體資產</td><td>手機、電腦、NAS、相機、家電</td><td>購買日期、保固期、存放位置</td></tr>
+          <tr><td>數位資產</td><td>帳號、訂閱服務、網域、VPS / 伺服器</td><td>續約日期、綁定信箱、到期提醒</td></tr>
+          <tr><td>檔案資產</td><td>證件、合約、發票、保固單、保險</td><td>證件號碼、有效期限、附件</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="boundary" aria-labelledby="boundary-title">
+  <div class="container grid l-split">
+    <div>
+      <h2 class="section-title" id="boundary-title">資料邊界</h2>
+      <p>歸嶼沒有帳號系統，也沒有雲端同步。第一次啟動時，它只在你指定的目錄裡建立一個 SQLite 資料庫和一個附件目錄。</p>
+      <p>備份是 AES-256-GCM 加密的單一檔案包，包含資料庫、附件清單、大小和 SHA-256 校驗值；還原前先驗證，失敗時自動回滾。</p>
+      <p>唯一會連網的動作是版本檢查：只存取公開的 GitHub latest release 介面，不上傳裝置、資產或使用資料。</p>
+    </div>
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr><th>項目</th><th>實際行為</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>儲存位置</td><td>本機資料目錄，見使用說明</td></tr>
+          <tr><td>備份格式</td><td>schema 3 加密單一檔案，Windows 與 Android 通用</td></tr>
+          <tr><td>上傳行為</td><td>不上傳資料庫、附件或使用資料</td></tr>
+          <tr><td>網路請求</td><td>僅版本檢查存取公開介面</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="capabilities" aria-labelledby="capabilities-title">
+  <div class="container">
+    <h2 class="section-title" id="capabilities-title">六項已經實現的能力</h2>
+    <ul class="grid l-thirds check-list">
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">資產管理</h3><p>新增、編輯、刪除與分類，欄位隨資產類型切換。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">附件管理</h3><p>拍照或選擇檔案，寫入前後校驗 SHA-256，失敗時清理殘留。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">到期提醒</h3><p>保固、網域與訂閱到期提醒，Android 上支援通知權限恢復。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">本機搜尋</h3><p>在本機資料庫中尋找資產，不經過網路。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">加密備份</h3><p>AES-256-GCM 備份，還原前驗證，失敗時回滾。</p></div>
+      </li>
+      <li>
+        <svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-check"></use></svg>
+        <div><h3 class="sub-title">匯入匯出</h3><p>CSV / JSON 明文交換，以及公開穩定版本的版本檢查。</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="platforms" aria-labelledby="platforms-title">
+  <div class="container grid l-halves">
+    <div>
+      <h2 class="section-title" id="platforms-title">三種語言</h2>
+      <p>介面提供簡體中文、繁體中文和 English，切換後重新啟動仍然保留。</p>
+      <p>說明、更新日誌和常見問題在三種語言下結構一致，術語與版本號互相對得上。</p>
+    </div>
+    <div>
+      <h2 class="section-title">兩個平台</h2>
+      <p>歸嶼目前在 Windows 與 Android 上建置和驗收。iOS 與 macOS 暫停，不提供工程與安裝檔。</p>
+      <p>兩個平台共用 schema 3 加密備份，可以靠加密備份包在裝置之間移轉資料。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="release" aria-labelledby="release-title">
+  <div class="container">
+    <h2 class="section-title" id="release-title"><svg width="24" height="24" aria-hidden="true"><use href="#clay-icon-download"></use></svg> 下載</h2>
+    <p><span class="pill pill-neutral">已發布 V0.19.0</span></p>
+    <p>目前版本 V0.19.0（2026-11-15）。下載頁提供 Windows 便攜版與 Android 安裝檔，以及安裝與校驗流程、目前已知限制。</p>
+    <div class="btn-row">
+      <a class="btn btn-secondary" href="download.html">查看下載說明</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq-entry" aria-labelledby="faq-entry-title">
+  <div class="container">
+    <h2 class="section-title" id="faq-entry-title">先看這三個問題</h2>
+    <div class="grid l-thirds">
+      <a class="card card--link" href="faq.html#platform">
+        <h3 class="card-title">支援哪些平台？</h3>
+        <p class="body-sm">Windows 與 Android；iOS / macOS 暫停。</p>
+      </a>
+      <a class="card card--link" href="faq.html#data">
+        <h3 class="card-title">資料存在哪裡？</h3>
+        <p class="body-sm">本機目錄裡的資料庫與附件，不上傳。</p>
+      </a>
+      <a class="card card--link" href="faq.html#restore">
+        <h3 class="card-title">換裝置怎麼辦？</h3>
+        <p class="body-sm">用加密備份包移轉，還原前會驗證。</p>
+      </a>
+    </div>
+  </div>
+</section>
